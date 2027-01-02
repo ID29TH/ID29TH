@@ -1,5 +1,5 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="495" height="190" viewBox="0 0 495 190" role="img" aria-label="WakaTime, last 7 days: Other 3 hrs 6 mins, JSON 58 mins, Text 51 mins, JavaScript 3 mins">
-  <title>WakaTime, last 7 days: Other 3 hrs 6 mins, JSON 58 mins, Text 51 mins, JavaScript 3 mins</title>
+<svg xmlns="http://www.w3.org/2000/svg" width="495" height="190" viewBox="0 0 495 190" role="img" aria-label="WakaTime, last 7 days: Other 2 hrs 38 mins, JSON 58 mins, Text 51 mins, JavaScript 3 mins">
+  <title>WakaTime, last 7 days: Other 2 hrs 38 mins, JSON 58 mins, Text 51 mins, JavaScript 3 mins</title>
   <style>
     text { font-family: 'Segoe UI', Ubuntu, 'Helvetica Neue', Sans-Serif; }
     .fade { opacity: 0; animation: fade .6s ease-in-out forwards; }
@@ -8,29 +8,29 @@
   <rect x="0.5" y="0.5" rx="10" width="494" height="189" fill="#000000" stroke="#21262d"/>
 
   <text x="25" y="38" fill="#ffffff" font-size="18" font-weight="600">Coding time</text>
-  <text x="470" y="38" text-anchor="end" fill="#8b949e" font-size="13">Total 5 hrs</text>
+  <text x="470" y="38" text-anchor="end" fill="#8b949e" font-size="13">Total 4 hrs 32 mins</text>
   <g class="fade" style="animation-delay:150ms" transform="translate(25, 60)">
     <text x="0" y="12" fill="#c9d1d9" font-size="13" font-weight="600">Other</text>
     <rect x="120" y="3" width="215" height="8" rx="4" fill="#1c1f24"/>
-    <rect x="120" y="3" width="133.1" height="8" rx="4" fill="#ffffff"/>
-    <text x="445" y="12" text-anchor="end" fill="#8b949e" font-size="12">3 hrs 6 mins</text>
+    <rect x="120" y="3" width="125.4" height="8" rx="4" fill="#ffffff"/>
+    <text x="445" y="12" text-anchor="end" fill="#8b949e" font-size="12">2 hrs 38 mins</text>
   </g>
   <g class="fade" style="animation-delay:270ms" transform="translate(25, 90)">
     <text x="0" y="12" fill="#c9d1d9" font-size="13" font-weight="600">JSON</text>
     <rect x="120" y="3" width="215" height="8" rx="4" fill="#1c1f24"/>
-    <rect x="120" y="3" width="42.0" height="8" rx="4" fill="#ffffff"/>
+    <rect x="120" y="3" width="46.3" height="8" rx="4" fill="#ffffff"/>
     <text x="445" y="12" text-anchor="end" fill="#8b949e" font-size="12">58 mins</text>
   </g>
   <g class="fade" style="animation-delay:390ms" transform="translate(25, 120)">
     <text x="0" y="12" fill="#c9d1d9" font-size="13" font-weight="600">Text</text>
     <rect x="120" y="3" width="215" height="8" rx="4" fill="#1c1f24"/>
-    <rect x="120" y="3" width="37.1" height="8" rx="4" fill="#ffffff"/>
+    <rect x="120" y="3" width="40.9" height="8" rx="4" fill="#ffffff"/>
     <text x="445" y="12" text-anchor="end" fill="#8b949e" font-size="12">51 mins</text>
   </g>
   <g class="fade" style="animation-delay:510ms" transform="translate(25, 150)">
     <text x="0" y="12" fill="#c9d1d9" font-size="13" font-weight="600">JavaScript</text>
     <rect x="120" y="3" width="215" height="8" rx="4" fill="#1c1f24"/>
-    <rect x="120" y="3" width="2.8" height="8" rx="4" fill="#ffffff"/>
+    <rect x="120" y="3" width="2.4" height="8" rx="4" fill="#ffffff"/>
     <text x="445" y="12" text-anchor="end" fill="#8b949e" font-size="12">3 mins</text>
   </g>
 </svg>
